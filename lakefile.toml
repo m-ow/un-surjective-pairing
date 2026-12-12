@@ -1,0 +1,18 @@
+name = "UNSurjectivePairing"
+defaultTargets = ["SPEta"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "SPEta"
+globs = ["SPEta.+"]
+
+# The statement of `un` with `sorry`, for the comparator (`comparator.json`).
+[[lean_lib]]
+name = "Challenge"
